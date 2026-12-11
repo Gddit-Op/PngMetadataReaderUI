@@ -91,7 +91,7 @@ internal static class ImageFormatHelper
 
             using var bitmap = new Bitmap(path);
             using var stream = new MemoryStream();
-            bitmap.Save(stream); // Avalonia encodes as PNG
+            bitmap.Save(stream, PngBitmapEncoderOptions.Default);
             base64 = Convert.ToBase64String(stream.ToArray());
             mimeType = "image/png";
             return true;

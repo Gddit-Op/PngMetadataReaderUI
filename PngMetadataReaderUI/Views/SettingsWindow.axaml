@@ -26,7 +26,7 @@
             <TextBox Grid.Row="0"
                      Grid.Column="1"
                      Text="{Binding IpAddress, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                     Watermark="127.0.0.1"
+                     PlaceholderText="127.0.0.1"
                      HorizontalAlignment="Stretch"/>
 
             <TextBlock Grid.Row="1"
@@ -72,7 +72,7 @@
             <TextBox Grid.Row="4"
                      Grid.Column="1"
                      Text="{Binding ModelId, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                     Watermark="model-id"
+                     PlaceholderText="model-id"
                      HorizontalAlignment="Stretch"/>
 
             <StackPanel Grid.Row="5"

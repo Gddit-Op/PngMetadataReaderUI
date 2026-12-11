@@ -15,13 +15,15 @@ Bei der Ordneranalyse werden stattdessen die Prompts aller Bilder im Format
 
 ## NativeAOT publish
 
-On Windows, publish through the repository script so NativeAOT can initialize a
-clean Visual C++ toolchain even when the shell was started by another Visual
-Studio version:
+Install the .NET 11 SDK and the Visual Studio **Desktop development with C++**
+workload. On Windows, the repository script lets Native AOT initialize the
+Visual C++ toolchain even when the shell was started by another Visual Studio
+version.
 
 ```powershell
 .\scripts\publish-aot.ps1
 ```
 
-The output is written to
-`PngMetadataReaderUI\bin\Release\net10.0\win-x64\publish`.
+The optimized .NET 11 publish uses Native AOT and favors executable size.
+The self-contained Windows x64 output is written to
+`PngMetadataReaderUI\bin\Release\net11.0\win-x64\publish`.

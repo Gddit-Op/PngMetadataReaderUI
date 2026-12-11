@@ -19,7 +19,7 @@
   - Produces binaries under `PngMetadataReaderUI/bin/Release/...` (adjust `-r` for your OS).
 
 ## Coding Style & Naming Conventions
-- Language: C# (.NET 9), nullable enabled.
+- Language: C# (.NET 11), nullable enabled.
 - Indentation: 4 spaces, file-scoped namespaces preferred.
 - MVVM: Use `CommunityToolkit.Mvvm` source generators (`[ObservableProperty]`, `[RelayCommand]`).
 - Naming: `PascalCase` for types/members; `camelCase` for locals; private fields with leading underscore (e.g., `_image`).
